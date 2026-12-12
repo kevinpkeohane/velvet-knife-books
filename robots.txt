@@ -1,0 +1,5 @@
+# robots.txt for thevelvetknife-books.com
+User-agent: *
+Allow: /
+
+Sitemap: https://thevelvetknife-books.com/sitemap.xml
